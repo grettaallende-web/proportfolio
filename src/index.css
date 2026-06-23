@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette matching Luciano Lugani style specs */
+  --color-surface: #10131b;
+  --color-surface-dim: #10131b;
+  --color-surface-bright: #363942;
+  --color-surface-lowest: #0b0e16;
+  --color-surface-low: #1c2027; /* Glassmorphism background default dark navy-grey */
+  --color-surface-container: #1c2027;
+  --color-surface-high: #272a32;
+  --color-surface-highest: #31353d;
+  
+  --color-on-surface: #e0e2ed;
+  --color-on-surface-variant: #c1c6d7;
+  
+  --color-outline: #8b90a0;
+  --color-outline-variant: #414754;
+  
+  --color-primary-glow: #007bff;
+  --color-primary: #adc7ff;
+  --color-on-primary: #002e68;
+  --color-primary-container: #4a8eff;
+  --color-on-primary-container: #00285b;
+  
+  --color-secondary: #dcb8ff;
+  --color-on-secondary: #480081;
+  --color-secondary-container: #7701d0;
+  --color-on-secondary-container: #dcb7ff;
+  
+  --color-tertiary: #00dce5;
+  --color-on-tertiary: #003739;
+  --color-tertiary-container: #00a1a7;
+  --color-on-tertiary-container: #002f32;
+  
+  --color-background: #10131b;
+  --color-on-background: #e0e2ed;
+  --color-surface-variant: #31353d;
+}
+
+/* Custom styles for high-end Glassmorphism and futuristic design */
+@layer utilities {
+  .glass-card {
+    background: rgba(28, 32, 39, 0.55);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card-hover:hover {
+    background: rgba(28, 32, 39, 0.75);
+    border-color: rgba(173, 199, 255, 0.25);
+    box-shadow: 0 10px 40px rgba(0, 75, 255, 0.08);
+    transform: translateY(-2px);
+  }
+
+  .glow-text-primary {
+    text-shadow: 0 0 20px rgba(173, 199, 255, 0.35);
+  }
+
+  .glow-text-tertiary {
+    text-shadow: 0 0 20px rgba(0, 220, 229, 0.35);
+  }
+
+  /* Scrollbar customization */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0e16;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #272a32;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #31353d;
+  }
+}

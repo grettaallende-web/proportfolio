@@ -1,0 +1,6 @@
+{
+  "name": "ProPortfolio",
+  "description": "Un portafolio ejecutivo de alto impacto para diseñadores y desarrolladores de software de elite, con estética glassmorphic de vanguardia y panel de administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
