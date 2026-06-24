@@ -34,7 +34,7 @@ export default function FeaturedGrid({
             Proyectos de Alto Impacto
           </h2>
         </div>
-        
+
         <button
           onClick={onExploreAll}
           className="group flex items-center gap-1.5 font-sans font-bold text-xs md:text-sm text-on-surface hover:text-tertiary tracking-wide transition-all duration-300"
@@ -47,7 +47,7 @@ export default function FeaturedGrid({
 
       {/* Asymmetric 3-Card Layout Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-        
+
         {/* LEFT COLUMN: Large Showcase Card (Case Study: Renovación de Identidad Global) */}
         <motion.div
           whileHover={{ y: -4 }}
@@ -59,9 +59,8 @@ export default function FeaturedGrid({
           {/* Card Image element as full background with fade-in gradient overlay */}
           <div className="absolute inset-0 z-0">
             <img
-              src={globalIdentityProj?.image || '/src/assets/images/skyscraper_project_1782139164146.jpg'}
+              src={globalIdentityProj?.image}
               alt={globalIdentityProj?.title}
-              referrerPolicy="no-referrer"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.03] filter brightness-75 select-none"
             />
             {/* Multi-layered dark overlay for high contrast readability of text at bottom */}
@@ -78,12 +77,12 @@ export default function FeaturedGrid({
             <span className="inline-block bg-secondary/20 border border-secondary/35 text-secondary text-[10px] font-bold font-mono tracking-[0.1em] px-3 py-1 rounded-md uppercase">
               {globalIdentityProj?.category || 'CASE STUDY'}
             </span>
-            
+
             <div className="space-y-2">
               <h3 className="font-sans font-extrabold text-2xl md:text-3xl text-white tracking-tight leading-snug group-hover:text-primary transition-colors duration-300">
                 {globalIdentityProj?.title || 'Renovación de Identidad Global'}
               </h3>
-              
+
               <p className="font-sans text-sm md:text-base text-on-surface-variant font-normal leading-relaxed max-w-xl">
                 {globalIdentityProj?.description || 'Estrategia y ejecución para la marca líder en tecnología de construcción sostenible.'}
               </p>
@@ -93,7 +92,7 @@ export default function FeaturedGrid({
 
         {/* RIGHT COLUMN: Two Stacked Cards */}
         <div className="col-span-1 lg:col-span-5 flex flex-col gap-6 justify-between items-stretch">
-          
+
           {/* Top Right Card: UX Visionary App */}
           <motion.div
             whileHover={{ y: -4 }}
@@ -105,9 +104,8 @@ export default function FeaturedGrid({
             {/* Card image header crop */}
             <div className="h-32 md:h-38 relative w-full overflow-hidden border-b border-white/5">
               <img
-                src={uxVisionaryProj?.image || '/src/assets/images/ux_visionary_project_1782139245431.jpg'}
+                src={uxVisionaryProj?.image}
                 alt={uxVisionaryProj?.title}
-                referrerPolicy="no-referrer"
                 className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02] filter brightness-90 select-none"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#10131b] to-transparent opacity-40" />
@@ -118,12 +116,12 @@ export default function FeaturedGrid({
               <span className="text-[10px] font-bold font-mono tracking-[0.15em] text-tertiary uppercase">
                 {uxVisionaryProj?.category || 'MOBILE FIRST'}
               </span>
-              
+
               <div>
                 <h3 className="font-sans font-bold text-xl text-white tracking-tight group-hover:text-primary transition-colors duration-300">
                   {uxVisionaryProj?.title || 'UX Visionary App'}
                 </h3>
-                
+
                 <p className="font-sans text-xs md:text-sm text-on-surface-variant font-normal leading-relaxed mt-1">
                   {uxVisionaryProj?.description || 'Rediseñando la interacción bancaria para la generación Alpha.'}
                 </p>
@@ -147,7 +145,7 @@ export default function FeaturedGrid({
               <h3 className="font-sans font-extrabold text-xl md:text-2xl text-white tracking-tight">
                 Más de 500 Clientes
               </h3>
-              
+
               <p className="font-sans text-xs md:text-sm text-on-surface-variant font-normal leading-relaxed">
                 Confianza depositada por líderes de la industria en 12 países diferentes.
               </p>
