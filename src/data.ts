@@ -2,7 +2,13 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
-
+import skyscraperImg from './assets/images/skyscraper_project_1782139164146.jpg';
+import uxImg from './assets/images/ux_visionary_project_1782139245431.jpg';
+import neobankImg from './assets/images/neobank_project_1782139179201.jpg';
+import smartHubImg from './assets/images/smarthub_project_1782139192028.jpg';
+import aiImg from './assets/images/ai_connection_project_1782139232935.jpg';
+import luxuryImg from './assets/images/luxury_phone_project_1782139204099.jpg';
+import architectImg from './assets/images/architect_project_1782139217041.jpg';
 import { Project, Stat, Competency } from './types';
 
 export const INITIAL_PROJECTS: Project[] = [
@@ -13,7 +19,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'STRATEGY',
     year: '2024',
     description: 'Estrategia y ejecución para la marca líder en tecnología de construcción sostenible.',
-    image: '/src/assets/images/skyscraper_project_1782139164146.jpg',
+    image: skyscraperImg,
     tags: ['BRANDING', 'SUSTAINABILITY', 'DESIGN SYSTEM'],
     isFeatured: true,
     featuredSize: 'large',
@@ -27,7 +33,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'FINTECH',
     year: '2024',
     description: 'Rediseñando la interacción bancaria para la generación Alpha.',
-    image: '/src/assets/images/ux_visionary_project_1782139245431.jpg',
+    image: uxImg,
     tags: ['FINANCIAL UX', 'INTERACTIVITY', 'IOS/ANDROID'],
     isFeatured: true,
     featuredSize: 'small-top',
@@ -41,7 +47,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'DEVELOPMENT',
     year: '2024',
     description: 'Plataforma de gestión bancaria de alta disponibilidad construida para procesar millones de transacciones con latencia mínima y seguridad de grado militar.',
-    image: '/src/assets/images/neobank_project_1782139179201.jpg',
+    image: neobankImg,
     tags: ['SUPABASE', 'NEXT.JS 14', 'TYPESCRIPT'],
     isFeatured: false,
     externalUrl: 'https://github.com',
@@ -54,7 +60,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'HARDWARE',
     year: '24/7',
     description: 'Sistema centralizado de control inteligente con interfaz táctil reactiva y aprendizaje automático.',
-    image: '/src/assets/images/smarthub_project_1782139192028.jpg',
+    image: smartHubImg,
     tags: ['REACT', 'TAILWIND'],
     isFeatured: false,
     externalUrl: 'https://github.com',
@@ -67,7 +73,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'PROCESSING',
     year: '2024',
     description: 'API de procesamiento de lenguaje natural optimizada para análisis de sentimientos en tiempo real.',
-    image: '/src/assets/images/ai_connection_project_1782139232935.jpg',
+    image: aiImg,
     tags: ['PYTHON', 'AWS'],
     isFeatured: false,
     externalUrl: 'https://github.com',
@@ -80,7 +86,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'REFINED UI',
     year: '2024',
     description: 'Experiencia de compra móvil premium con animaciones fluidas e integración nativa de Apple Pay.',
-    image: '/src/assets/images/luxury_phone_project_1782139204099.jpg',
+    image: luxuryImg,
     tags: ['FLUTTER', 'POSTGRES'],
     isFeatured: false,
     externalUrl: 'https://github.com',
@@ -93,7 +99,7 @@ export const INITIAL_PROJECTS: Project[] = [
     subCategory: 'RUST ENGINE',
     year: '2024',
     description: 'Herramienta colaborativa para arquitectos que permite renderizado en tiempo real en la nube.',
-    image: '/src/assets/images/architect_project_1782139217041.jpg',
+    image: architectImg,
     tags: ['WEBGL', 'RUST'],
     isFeatured: false,
     externalUrl: 'https://github.com',
